@@ -16,10 +16,10 @@ function Translator() {
       method: "POST",
       url: "https://google-translator9.p.rapidapi.com/v2",
       headers: {
-        "content-type": "application/json",
-        "X-RapidAPI-Key": "801c029edbmsh7f3d4a3c064d54ep1ad557jsn6bc7b5cb6e1c",
-        "X-RapidAPI-Host": "google-translator9.p.rapidapi.com",
-      },
+  "content-type": "application/json",
+  "X-RapidAPI-Key": import.meta.env.VITE_RAPIDAPI_KEY,
+  "X-RapidAPI-Host": "google-translator9.p.rapidapi.com",
+},
       data: {
         q: text,
         source: "en",
@@ -43,7 +43,7 @@ function Translator() {
 
   return (
     <div className="min-h-screen flex justify-center items-center bg-gray-100 p-4">
-      <div className="bg-white shadow-lg rounded-lg p-6 w-full max-w-md">
+      <div className="max-w-xl mx-auto p-6 bg-white rounded-xl shadow-lg">
         <h1 className="text-3xl font-bold text-center mb-5">
           Text Translator
         </h1>
